@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="MrZH1AR Banner" width="100%" />
+  <img src="./assets/header-v2.svg" alt="MrZH1AR Banner" width="100%" />
 </div>
 
 <div align="center">
@@ -10,11 +10,11 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="MrZH1AR Terminal Card" width="100%" />
+  <img src="./assets/terminal-v2.svg" alt="MrZH1AR Terminal Card" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+  <img src="./assets/footer-v2.svg" alt="Footer" width="100%" />
 </div>
