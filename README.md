@@ -3,8 +3,12 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Premionix-Founder_%26_CEO-a371f7?style=flat-square&labelColor=161b22" alt="Founder & CEO of Premionix" />
-  <img src="https://img.shields.io/badge/Nexus_Clubs-Founder_%26_Council_Head-3fb950?style=flat-square&labelColor=161b22" alt="Founder & Council Head at Nexus Clubs" />
+  <a href="https://premionix.com">
+    <img src="https://img.shields.io/badge/Premionix-Founder_%26_CEO-a371f7?style=flat-square&labelColor=161b22" alt="Founder & CEO of Premionix" />
+  </a>
+  <a href="https://joinnexus.club">
+    <img src="https://img.shields.io/badge/Nexus_Clubs-Founder_%26_Council_Head-3fb950?style=flat-square&labelColor=161b22" alt="Founder & Council Head at Nexus Clubs" />
+  </a>
 </div>
 
 <br/>
